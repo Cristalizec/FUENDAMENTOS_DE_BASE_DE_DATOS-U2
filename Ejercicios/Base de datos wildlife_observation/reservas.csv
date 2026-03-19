@@ -1,0 +1,94 @@
+"id_reserva","nombre_reserva","ubicacion","tipo_ecosistema","area_km2"
+1,"Reserva Jaguar","Chiapas","Selva",120
+2,"Bosque Azul","Oaxaca","Bosque",80
+3,"Reserva Venado","Sonora","Desierto",150
+4,"Reserva Jaguar","Chiapas","Selva",120
+5,"Bosque Azul","Oaxaca","Bosque",80
+6,"Reserva Venado","Sonora","Desierto",150
+7,"Laguna Verde","Veracruz","Humedal",60
+8,"Selva Maya","Quintana Roo","Selva",210
+9,"Monte Claro","Jalisco","Bosque",95
+10,"Reserva Colibri","Puebla","Bosque",70
+11,"Reserva Tortuga","Yucatan","Costero",130
+12,"Reserva Aguila","Durango","Montaña",160
+13,"Reserva Lobo","Chihuahua","Bosque",190
+14,"Reserva Puma","Michoacan","Bosque",140
+15,"Reserva Coyote","Zacatecas","Semidesierto",110
+16,"Reserva Delfin","Baja California","Marino",200
+17,"Reserva Iguana","Tabasco","Selva",75
+18,"Reserva Mono","Campeche","Selva",155
+19,"Reserva Flamingo","Yucatan","Costero",88
+20,"Reserva Halcon","Nuevo Leon","Montaña",135
+21,"Reserva Guacamaya","Chiapas","Selva",170
+22,"Reserva Ocelote","Veracruz","Selva",98
+23,"Reserva Mapache","Sinaloa","Bosque",105
+24,"Reserva Quetzal","Chiapas","Selva",160
+25,"Reserva Tapir","Tabasco","Selva",150
+26,"Reserva Jaguarundi","Campeche","Selva",140
+27,"Reserva Coral","Quintana Roo","Marino",200
+28,"Reserva Sierra Norte","Oaxaca","Bosque",210
+29,"Reserva Cumbres","Nuevo Leon","Montaña",190
+30,"Reserva Cedros","Baja California","Bosque",180
+31,"Reserva Pelicano","Sinaloa","Costero",120
+32,"Reserva Tiburon","Sonora","Marino",210
+33,"Reserva Estrella","Durango","Bosque",160
+34,"Reserva Horizonte","Jalisco","Bosque",150
+35,"Reserva Lluvia","Veracruz","Selva",170
+36,"Reserva Amanecer","Chiapas","Selva",180
+37,"Reserva Atardecer","Michoacan","Bosque",140
+38,"Reserva Luna","Yucatan","Costero",100
+39,"Reserva Sol","Sonora","Desierto",220
+40,"Reserva Estepa","Coahuila","Desierto",210
+41,"Reserva Niebla","Oaxaca","Bosque",130
+42,"Reserva Brisa","Baja California","Costero",140
+43,"Reserva Palma","Quintana Roo","Selva",160
+44,"Reserva Arena","Sonora","Desierto",190
+45,"Reserva Cascada","Chiapas","Selva",200
+46,"Reserva Rio Azul","Veracruz","Humedal",150
+47,"Reserva Bosque Real","Jalisco","Bosque",170
+48,"Reserva Montaña Alta","Durango","Montaña",210
+49,"Reserva Pino","Chihuahua","Bosque",140
+50,"Reserva Roble","Puebla","Bosque",120
+51,"Reserva Cedro","Oaxaca","Bosque",110
+52,"Reserva Paraiso","Quintana Roo","Selva",180
+53,"Reserva Isla Verde","Baja California","Marino",190
+54,"Reserva Costa Azul","Guerrero","Costero",200
+55,"Reserva Playa Blanca","Nayarit","Costero",150
+56,"Reserva Horizonte Sur","Chiapas","Selva",170
+57,"Reserva Laguna Azul","Veracruz","Humedal",130
+58,"Reserva Pico Alto","Nuevo Leon","Montaña",210
+59,"Reserva Colina","Michoacan","Bosque",120
+60,"Reserva Horizonte Norte","Oaxaca","Bosque",140
+61,"Reserva Horizonte Este","Chihuahua","Bosque",160
+62,"Reserva Horizonte Oeste","Tabasco","Selva",170
+63,"Reserva Horizonte Central","Sonora","Desierto",220
+64,"Reserva Bosque Claro","Jalisco","Bosque",150
+65,"Reserva Bosque Oscuro","Durango","Bosque",160
+66,"Reserva Selva Profunda","Chiapas","Selva",210
+67,"Reserva Selva Dorada","Quintana Roo","Selva",200
+68,"Reserva Mar Azul","Baja California","Marino",230
+69,"Reserva Costa Dorada","Guerrero","Costero",190
+70,"Reserva Rio Verde","Veracruz","Humedal",140
+71,"Reserva Valle Verde","Puebla","Bosque",120
+72,"Reserva Valle Azul","Oaxaca","Bosque",130
+73,"Reserva Valle Dorado","Chiapas","Selva",170
+74,"Reserva Horizonte Azul","Sonora","Desierto",210
+75,"Reserva Horizonte Dorado","Durango","Bosque",160
+76,"Reserva Horizonte Verde","Jalisco","Bosque",170
+77,"Reserva Horizonte Blanco","Chihuahua","Bosque",180
+78,"Reserva Horizonte Negro","Michoacan","Bosque",140
+79,"Reserva Horizonte Rojo","Veracruz","Selva",190
+80,"Reserva Horizonte Plata","Tabasco","Selva",170
+81,"Reserva Horizonte Oro","Oaxaca","Bosque",160
+82,"Reserva Horizonte Jade","Chiapas","Selva",200
+83,"Reserva Horizonte Esmeralda","Quintana Roo","Selva",210
+84,"Reserva Sierra Verde","Durango","Montaña",200
+85,"Reserva Sierra Azul","Chihuahua","Montaña",210
+86,"Reserva Sierra Dorada","Oaxaca","Montaña",190
+87,"Reserva Sierra Alta","Chiapas","Montaña",220
+88,"Reserva Sierra Baja","Sonora","Montaña",180
+89,"Reserva Sierra Norte Real","Puebla","Montaña",170
+90,"Reserva Sierra Sur","Guerrero","Montaña",200
+91,"Reserva Sierra Este","Veracruz","Montaña",210
+92,"Reserva Sierra Oeste","Jalisco","Montaña",190
+93,"Reserva Sierra Central","Michoacan","Montaña",200
